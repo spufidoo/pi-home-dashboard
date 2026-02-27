@@ -39,6 +39,8 @@ git clone https://github.com/YOUR_USERNAME/pi-home-dashboard.git RPi
 cd RPi
 ```
 
+*(Replace `YOUR_USERNAME` with your GitHub username after creating the repo.)*
+
 ### 3. Configure
 
 Edit `dashboard/js/config.js`:
