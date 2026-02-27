@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0f172a">
+  <title>Home Dashboard</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header with date/time (always visible) -->
+    <header class="header">
+      <div class="header-time" id="headerTime">--:--</div>
+      <div class="header-date" id="headerDate">Loading...</div>
+    </header>
+
+    <!-- Main carousel -->
+    <main class="main">
+      <div class="swiper carousel">
+        <div class="swiper-wrapper" id="carouselWrapper">
+          <!-- Cards injected by app.js from config -->
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </main>
+
+    <!-- Full-screen overlay for opened module -->
+    <div class="overlay" id="overlay">
+      <button class="overlay-close" id="overlayClose" aria-label="Close">×</button>
+      <iframe class="overlay-frame" id="overlayFrame" title="Module content"></iframe>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

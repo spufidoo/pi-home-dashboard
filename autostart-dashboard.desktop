@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Home Dashboard
+Comment=Start dashboard in kiosk mode
+Exec=/bin/bash /home/pi/RPi/start-dashboard.sh
+X-GNOME-Autostart-enabled=true

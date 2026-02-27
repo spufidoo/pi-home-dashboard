@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="view">
+  <h1>Weather</h1>
+  <div class="weather-current" id="weatherCurrent">
+    <div class="weather-temp" id="weatherTemp">--°</div>
+    <div class="weather-desc" id="weatherDesc">Loading...</div>
+    <div class="weather-details">
+      <div class="weather-detail">
+        <div class="weather-detail-label">Humidity</div>
+        <div class="weather-detail-value" id="weatherHumidity">--%</div>
+      </div>
+      <div class="weather-detail">
+        <div class="weather-detail-label">Wind</div>
+        <div class="weather-detail-value" id="weatherWind">-- km/h</div>
+      </div>
+    </div>
+  </div>
+  <div class="weather-forecast">
+    <h3>7-day forecast</h3>
+    <div class="forecast-grid" id="forecastGrid"></div>
+  </div>
+  <script src="../js/config.js"></script>
+  <script src="../js/weather.js"></script>
+</body>
+</html>
